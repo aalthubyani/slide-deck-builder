@@ -1,0 +1,14 @@
+{
+  "name": "slide-deck-builder",
+  "version": "1.0.0",
+  "description": "Generates styled PowerPoint decks from a JSON content file using pptxgenjs",
+  "main": "build.js",
+  "private": true,
+  "scripts": {
+    "build": "node build.js"
+  },
+  "keywords": ["pptx", "powerpoint", "pptxgenjs", "slides"],
+  "dependencies": {
+    "pptxgenjs": "^4.0.1"
+  }
+}

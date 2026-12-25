@@ -1,0 +1,79 @@
+{
+  "title": "Medication Safety Essentials",
+  "fileName": "medication-safety-essentials",
+  "author": "Workshop Facilitator",
+  "footer": "Medication Safety Essentials · Sample deck",
+  "theme": "navy",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Medication Safety Essentials",
+      "subtitle": "Pharmacy Internship Readiness Workshop · Day 1",
+      "presenter": "Workshop Facilitator",
+      "date": "2026",
+      "notes": "Welcome the group and explain the day's structure."
+    },
+    {
+      "type": "bullets",
+      "title": "Learning objectives",
+      "items": [
+        "Describe where medication errors happen in the medication-use process",
+        "Recognise common high-alert medications",
+        { "text": "Apply simple checks before every dispensing step", "sub": ["Patient identity", "Allergies", "Dose and route"] },
+        "Report errors and near misses without blame"
+      ],
+      "note": "By the end of today you should be able to run these checks without notes."
+    },
+    {
+      "type": "section",
+      "label": "Part 1",
+      "title": "Where errors happen"
+    },
+    {
+      "type": "twoColumn",
+      "title": "Error-prone steps",
+      "left": {
+        "heading": "Prescribing",
+        "items": ["Illegible or incomplete orders", "Look-alike, sound-alike drug names", "Missing weight or renal function"]
+      },
+      "right": {
+        "heading": "Dispensing",
+        "items": ["Selecting the wrong strength", "Labelling errors", "Skipping the final check under time pressure"]
+      }
+    },
+    {
+      "type": "table",
+      "title": "High-alert medications",
+      "columns": ["Drug class", "Example", "Key check"],
+      "columnWeights": [1.2, 1.2, 2],
+      "rows": [
+        ["Anticoagulants", "Warfarin", "Check the latest INR before any dose change"],
+        ["Insulin", "Insulin glargine", "Dose in units, never in mL"],
+        ["Opioids", "Morphine", "Watch respiratory rate and sedation"],
+        ["Concentrated electrolytes", "Potassium chloride", "Always diluted; never given as an IV push"]
+      ],
+      "note": "Extra checks for these drugs prevent the most serious harm."
+    },
+    {
+      "type": "keyPoint",
+      "text": "Read back every verbal order before acting on it.",
+      "caption": "A five-second habit that catches dose and drug-name mix-ups."
+    },
+    {
+      "type": "bullets",
+      "title": "Your daily safety checklist",
+      "items": [
+        "Confirm two patient identifiers",
+        "Check allergies before every new order",
+        "Verify the dose against weight and renal function",
+        "Document and report near misses"
+      ],
+      "notes": "Ask each participant to name the step they most often skip."
+    },
+    {
+      "type": "closing",
+      "title": "Questions?",
+      "subtitle": "Thank you for taking part"
+    }
+  ]
+}
